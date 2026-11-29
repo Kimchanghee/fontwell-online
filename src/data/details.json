@@ -1,44 +1,14 @@
 {
- "asOf": "2026-11-28T22:51:47.140Z",
+ "asOf": "2026-11-29T23:00:41.686Z",
  "source": "google/fonts METADATA.pb files",
  "sourceUrl": "https://github.com/google/fonts",
  "commit": "5026800714d07231937d92eb4cceabf06e05d74e",
  "items": {
-  "Google Sans": {
-   "license": "OFL",
-   "copyright": "Copyright 2025 The Google Sans Project Authors (github.com/googlefonts/googlesans)",
-   "repo": "https://github.com/googlefonts/googlesans",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/googlesans/METADATA.pb"
-  },
   "Roboto": {
    "license": "OFL",
    "copyright": "Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic)",
    "repo": "https://github.com/googlefonts/roboto-classic",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/roboto/METADATA.pb"
-  },
-  "Noto Sans JP": {
-   "license": "OFL",
-   "copyright": "(c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-   "repo": "https://github.com/notofonts/noto-cjk",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notosansjp/METADATA.pb"
-  },
-  "Lato": {
-   "license": "OFL",
-   "copyright": "Copyright (c) 2011-2015 by tyPoland Lukasz Dziedzic (http://www.typoland.com/) with Reserved Font Name \\\"Lato\\\". Licensed under the SIL Open Font License, Version 1.1 (http://scripts.sil.org/OFL). ",
-   "repo": "https://github.com/googlefonts/lato",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/lato/METADATA.pb"
-  },
-  "Inter": {
-   "license": "OFL",
-   "copyright": "Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)",
-   "repo": "https://www.github.com/rsms/inter",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/inter/METADATA.pb"
-  },
-  "Montserrat": {
-   "license": "OFL",
-   "copyright": "Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)",
-   "repo": "https://github.com/JulietaUla/Montserrat",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/montserrat/METADATA.pb"
   },
   "Poppins": {
    "license": "OFL",
@@ -46,11 +16,41 @@
    "repo": "https://github.com/itfoundry/Poppins",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/poppins/METADATA.pb"
   },
+  "Lato": {
+   "license": "OFL",
+   "copyright": "Copyright (c) 2011-2015 by tyPoland Lukasz Dziedzic (http://www.typoland.com/) with Reserved Font Name \\\"Lato\\\". Licensed under the SIL Open Font License, Version 1.1 (http://scripts.sil.org/OFL). ",
+   "repo": "https://github.com/googlefonts/lato",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/lato/METADATA.pb"
+  },
+  "Montserrat": {
+   "license": "OFL",
+   "copyright": "Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)",
+   "repo": "https://github.com/JulietaUla/Montserrat",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/montserrat/METADATA.pb"
+  },
+  "Noto Sans JP": {
+   "license": "OFL",
+   "copyright": "(c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+   "repo": "https://github.com/notofonts/noto-cjk",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notosansjp/METADATA.pb"
+  },
   "Open Sans": {
    "license": "OFL",
    "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
    "repo": "https://github.com/googlefonts/opensans",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/opensans/METADATA.pb"
+  },
+  "Google Sans": {
+   "license": "OFL",
+   "copyright": "Copyright 2025 The Google Sans Project Authors (github.com/googlefonts/googlesans)",
+   "repo": "https://github.com/googlefonts/googlesans",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/googlesans/METADATA.pb"
+  },
+  "Inter": {
+   "license": "OFL",
+   "copyright": "Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)",
+   "repo": "https://www.github.com/rsms/inter",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/inter/METADATA.pb"
   },
   "Roboto Mono": {
    "license": "OFL",
@@ -58,23 +58,23 @@
    "repo": "https://github.com/googlefonts/RobotoMono",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/robotomono/METADATA.pb"
   },
-  "Roboto Condensed": {
-   "license": "OFL",
-   "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
-   "repo": "https://github.com/googlefonts/roboto-classic",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/robotocondensed/METADATA.pb"
-  },
   "DM Sans": {
    "license": "OFL",
    "copyright": "Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)",
    "repo": "https://github.com/googlefonts/dm-fonts",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/dmsans/METADATA.pb"
   },
-  "Nunito Sans": {
+  "Roboto Condensed": {
    "license": "OFL",
-   "copyright": "Copyright 2016 The Nunito Sans Project Authors (https://github.com/Fonthausen/NunitoSans)",
-   "repo": "https://github.com/googlefonts/NunitoSans",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/nunitosans/METADATA.pb"
+   "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+   "repo": "https://github.com/googlefonts/roboto-classic",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/robotocondensed/METADATA.pb"
+  },
+  "Oswald": {
+   "license": "OFL",
+   "copyright": "Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)",
+   "repo": "https://github.com/googlefonts/OswaldFont",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/oswald/METADATA.pb"
   },
   "Playfair Display": {
    "license": "OFL",
@@ -82,11 +82,11 @@
    "repo": "https://github.com/aaronbell/Playfair-Display",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/playfairdisplay/METADATA.pb"
   },
-  "Oswald": {
+  "Nunito Sans": {
    "license": "OFL",
-   "copyright": "Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)",
-   "repo": "https://github.com/googlefonts/OswaldFont",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/oswald/METADATA.pb"
+   "copyright": "Copyright 2016 The Nunito Sans Project Authors (https://github.com/Fonthausen/NunitoSans)",
+   "repo": "https://github.com/googlefonts/NunitoSans",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/nunitosans/METADATA.pb"
   },
   "Arimo": {
    "license": "OFL",
@@ -100,17 +100,17 @@
    "repo": "https://github.com/notofonts/latin-greek-cyrillic",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notosans/METADATA.pb"
   },
-  "Manrope": {
+  "Rubik": {
    "license": "OFL",
-   "copyright": "Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)",
-   "repo": "https://github.com/googlefonts/manrope",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/manrope/METADATA.pb"
+   "copyright": "Copyright 2015 The Rubik Project Authors (https://github.com/googlefonts/rubik)",
+   "repo": "https://github.com/googlefonts/rubik",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/rubik/METADATA.pb"
   },
-  "Roboto Slab": {
-   "license": "APACHE2",
-   "copyright": "Copyright 2018 The Roboto Slab Project Authors (https://github.com/googlefonts/robotoslab)",
-   "repo": "https://github.com/googlefonts/robotoslab",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/apache/robotoslab/METADATA.pb"
+  "Kanit": {
+   "license": "OFL",
+   "copyright": "Copyright 2020 The Kanit Project Authors (https://github.com/cadsondemak/kanit)",
+   "repo": "https://github.com/cadsondemak/kanit",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/kanit/METADATA.pb"
   },
   "Nunito": {
    "license": "OFL",
@@ -124,17 +124,11 @@
    "repo": "https://github.com/theleagueof/raleway",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/raleway/METADATA.pb"
   },
-  "Rubik": {
+  "Manrope": {
    "license": "OFL",
-   "copyright": "Copyright 2015 The Rubik Project Authors (https://github.com/googlefonts/rubik)",
-   "repo": "https://github.com/googlefonts/rubik",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/rubik/METADATA.pb"
-  },
-  "Kanit": {
-   "license": "OFL",
-   "copyright": "Copyright 2020 The Kanit Project Authors (https://github.com/cadsondemak/kanit)",
-   "repo": "https://github.com/cadsondemak/kanit",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/kanit/METADATA.pb"
+   "copyright": "Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)",
+   "repo": "https://github.com/googlefonts/manrope",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/manrope/METADATA.pb"
   },
   "Outfit": {
    "license": "OFL",
@@ -142,29 +136,17 @@
    "repo": "https://github.com/Outfitio/Outfit-Fonts",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/outfit/METADATA.pb"
   },
+  "Roboto Slab": {
+   "license": "APACHE2",
+   "copyright": "Copyright 2018 The Roboto Slab Project Authors (https://github.com/googlefonts/robotoslab)",
+   "repo": "https://github.com/googlefonts/robotoslab",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/apache/robotoslab/METADATA.pb"
+  },
   "Plus Jakarta Sans": {
    "license": "OFL",
    "copyright": "Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)",
    "repo": "https://github.com/tokotype/PlusJakartaSans",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/plusjakartasans/METADATA.pb"
-  },
-  "Ubuntu": {
-   "license": "UFL",
-   "copyright": "Copyright 2011 Canonical Ltd. Licensed under the Ubuntu Font Licence 1.0",
-   "repo": "https://github.com/googlefonts/googlefontdirectory-hg",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ufl/ubuntu/METADATA.pb"
-  },
-  "Figtree": {
-   "license": "OFL",
-   "copyright": "Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)",
-   "repo": "https://github.com/erikdkennedy/figtree",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/figtree/METADATA.pb"
-  },
-  "Lora": {
-   "license": "OFL",
-   "copyright": "Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name \\\"Lora\\\".",
-   "repo": "https://github.com/cyrealtype/Lora-Cyrillic",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/lora/METADATA.pb"
   },
   "Archivo": {
    "license": "OFL",
@@ -172,59 +154,11 @@
    "repo": "https://github.com/Omnibus-Type/Archivo",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/archivo/METADATA.pb"
   },
-  "Work Sans": {
-   "license": "OFL",
-   "copyright": "Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)",
-   "repo": "https://github.com/weiweihuanghuang/Work-Sans",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/worksans/METADATA.pb"
-  },
-  "Noto Sans KR": {
-   "license": "OFL",
-   "copyright": "(c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-   "repo": "https://github.com/notofonts/noto-cjk",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notosanskr/METADATA.pb"
-  },
-  "Jost": {
-   "license": "OFL",
-   "copyright": "Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type/Jost)",
-   "repo": "https://github.com/indestructible-type/Jost",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/jost/METADATA.pb"
-  },
   "Merriweather": {
    "license": "OFL",
    "copyright": "Copyright 2024 The Merriweather Project Authors (https://github.com/EbenSorkin/Merriweather4) with Reserved Font Name \\\"Merriweather\\\".",
    "repo": "https://github.com/EbenSorkin/Merriweather4",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/merriweather/METADATA.pb"
-  },
-  "JetBrains Mono": {
-   "license": "OFL",
-   "copyright": "Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)",
-   "repo": "https://github.com/JetBrains/JetBrainsMono",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/jetbrainsmono/METADATA.pb"
-  },
-  "Bebas Neue": {
-   "license": "OFL",
-   "copyright": "Copyright 2019 The Bebas Neue Project Authors (https://github.com/dharmatype/Bebas-Neue)",
-   "repo": "https://github.com/dharmatype/Bebas-Neue",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/bebasneue/METADATA.pb"
-  },
-  "Barlow": {
-   "license": "OFL",
-   "copyright": "Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)",
-   "repo": "https://github.com/jpt/barlow",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/barlow/METADATA.pb"
-  },
-  "Mulish": {
-   "license": "OFL",
-   "copyright": "Copyright 2016 The Mulish Project Authors (https://github.com/googlefonts/mulish)",
-   "repo": "https://github.com/googlefonts/mulish",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/mulish/METADATA.pb"
-  },
-  "Noto Sans TC": {
-   "license": "OFL",
-   "copyright": "(c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-   "repo": "https://github.com/notofonts/noto-cjk",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notosanstc/METADATA.pb"
   },
   "Archivo Black": {
    "license": "OFL",
@@ -232,11 +166,53 @@
    "repo": "https://github.com/Omnibus-Type/ArchivoBlack",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/archivoblack/METADATA.pb"
   },
-  "IBM Plex Sans": {
+  "Lora": {
    "license": "OFL",
-   "copyright": "Copyright 2019 IBM Corp. All rights reserved.",
-   "repo": "https://github.com/googlefonts/plex",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/ibmplexsans/METADATA.pb"
+   "copyright": "Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name \\\"Lora\\\".",
+   "repo": "https://github.com/cyrealtype/Lora-Cyrillic",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/lora/METADATA.pb"
+  },
+  "Ubuntu": {
+   "license": "UFL",
+   "copyright": "Copyright 2011 Canonical Ltd. Licensed under the Ubuntu Font Licence 1.0",
+   "repo": "https://github.com/googlefonts/googlefontdirectory-hg",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ufl/ubuntu/METADATA.pb"
+  },
+  "Work Sans": {
+   "license": "OFL",
+   "copyright": "Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)",
+   "repo": "https://github.com/weiweihuanghuang/Work-Sans",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/worksans/METADATA.pb"
+  },
+  "Figtree": {
+   "license": "OFL",
+   "copyright": "Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)",
+   "repo": "https://github.com/erikdkennedy/figtree",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/figtree/METADATA.pb"
+  },
+  "Bebas Neue": {
+   "license": "OFL",
+   "copyright": "Copyright 2019 The Bebas Neue Project Authors (https://github.com/dharmatype/Bebas-Neue)",
+   "repo": "https://github.com/dharmatype/Bebas-Neue",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/bebasneue/METADATA.pb"
+  },
+  "Noto Sans KR": {
+   "license": "OFL",
+   "copyright": "(c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+   "repo": "https://github.com/notofonts/noto-cjk",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notosanskr/METADATA.pb"
+  },
+  "Noto Sans TC": {
+   "license": "OFL",
+   "copyright": "(c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+   "repo": "https://github.com/notofonts/noto-cjk",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notosanstc/METADATA.pb"
+  },
+  "JetBrains Mono": {
+   "license": "OFL",
+   "copyright": "Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)",
+   "repo": "https://github.com/JetBrains/JetBrainsMono",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/jetbrainsmono/METADATA.pb"
   },
   "Prompt": {
    "license": "OFL",
@@ -244,29 +220,17 @@
    "repo": "https://github.com/cadsondemak/prompt",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/prompt/METADATA.pb"
   },
-  "Source Sans 3": {
+  "Mulish": {
    "license": "OFL",
-   "copyright": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
-   "repo": "https://github.com/adobe-fonts/source-sans",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/sourcesans3/METADATA.pb"
+   "copyright": "Copyright 2016 The Mulish Project Authors (https://github.com/googlefonts/mulish)",
+   "repo": "https://github.com/googlefonts/mulish",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/mulish/METADATA.pb"
   },
-  "Quicksand": {
+  "Jost": {
    "license": "OFL",
-   "copyright": "Copyright 2019 The Quicksand Project Authors (https://github.com/andrew-paglinawan/QuicksandFamily.git), with Reserved Font Name \\\"Quicksand\\\"",
-   "repo": "https://github.com/ThomasJockin/QuicksandFamily",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/quicksand/METADATA.pb"
-  },
-  "PT Sans": {
-   "license": "OFL",
-   "copyright": "Copyright © 2009 ParaType Ltd (yakupov@paratype.com). All rights reserved.",
-   "repo": "https://github.com/googlefonts/ptsans",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/ptsans/METADATA.pb"
-  },
-  "Cormorant Garamond": {
-   "license": "OFL",
-   "copyright": "Copyright 2015 The Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)",
-   "repo": "https://github.com/CatharsisFonts/Cormorant",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/cormorantgaramond/METADATA.pb"
+   "copyright": "Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type/Jost)",
+   "repo": "https://github.com/indestructible-type/Jost",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/jost/METADATA.pb"
   },
   "Saira": {
    "license": "OFL",
@@ -274,17 +238,23 @@
    "repo": "https://github.com/Omnibus-Type/Saira",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/saira/METADATA.pb"
   },
-  "Space Grotesk": {
+  "Barlow": {
    "license": "OFL",
-   "copyright": "Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)",
-   "repo": "https://github.com/floriankarsten/space-grotesk",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/spacegrotesk/METADATA.pb"
+   "copyright": "Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)",
+   "repo": "https://github.com/jpt/barlow",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/barlow/METADATA.pb"
   },
-  "Black Ops One": {
+  "IBM Plex Sans": {
    "license": "OFL",
-   "copyright": "Copyright 2022 The PinyonScript Project Authors (https://github.com/SorkinType/Black-Ops)",
-   "repo": "https://github.com/SorkinType/Black-Ops",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/blackopsone/METADATA.pb"
+   "copyright": "Copyright 2019 IBM Corp. All rights reserved.",
+   "repo": "https://github.com/googlefonts/plex",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/ibmplexsans/METADATA.pb"
+  },
+  "Quicksand": {
+   "license": "OFL",
+   "copyright": "Copyright 2019 The Quicksand Project Authors (https://github.com/andrew-paglinawan/QuicksandFamily.git), with Reserved Font Name \\\"Quicksand\\\"",
+   "repo": "https://github.com/ThomasJockin/QuicksandFamily",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/quicksand/METADATA.pb"
   },
   "Instrument Serif": {
    "license": "OFL",
@@ -292,23 +262,17 @@
    "repo": "https://github.com/Instrument/instrument-serif",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/instrumentserif/METADATA.pb"
   },
-  "Bricolage Grotesque": {
+  "Black Ops One": {
    "license": "OFL",
-   "copyright": "Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)",
-   "repo": "https://github.com/ateliertriay/bricolage",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/bricolagegrotesque/METADATA.pb"
+   "copyright": "Copyright 2022 The PinyonScript Project Authors (https://github.com/SorkinType/Black-Ops)",
+   "repo": "https://github.com/SorkinType/Black-Ops",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/blackopsone/METADATA.pb"
   },
-  "Barlow Condensed": {
+  "PT Sans": {
    "license": "OFL",
-   "copyright": "Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)",
-   "repo": "https://github.com/jpt/barlow",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/barlowcondensed/METADATA.pb"
-  },
-  "Karla": {
-   "license": "OFL",
-   "copyright": "Copyright 2019 The Karla Project Authors (https://github.com/googlefonts/karla)",
-   "repo": "https://github.com/googlefonts/karla",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/karla/METADATA.pb"
+   "copyright": "Copyright © 2009 ParaType Ltd (yakupov@paratype.com). All rights reserved.",
+   "repo": "https://github.com/googlefonts/ptsans",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/ptsans/METADATA.pb"
   },
   "Share Tech": {
    "license": "OFL",
@@ -316,23 +280,53 @@
    "repo": "https://github.com/m4rc1e/ShareTech",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/sharetech/METADATA.pb"
   },
+  "Smooch Sans": {
+   "license": "OFL",
+   "copyright": "Copyright 2016 The Smooch Sans Project Authors (https://github.com/googlefonts/smooch-sans)",
+   "repo": "https://github.com/googlefonts/smooch-sans",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/smoochsans/METADATA.pb"
+  },
+  "Cormorant Garamond": {
+   "license": "OFL",
+   "copyright": "Copyright 2015 The Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)",
+   "repo": "https://github.com/CatharsisFonts/Cormorant",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/cormorantgaramond/METADATA.pb"
+  },
   "Anton": {
    "license": "OFL",
    "copyright": "Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)",
    "repo": "https://github.com/googlefonts/AntonFont",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/anton/METADATA.pb"
   },
-  "Inconsolata": {
+  "Source Sans 3": {
    "license": "OFL",
-   "copyright": "Copyright 2006 The Inconsolata Project Authors (https://github.com/cyrealtype/Inconsolata)",
-   "repo": "https://github.com/googlefonts/Inconsolata",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/inconsolata/METADATA.pb"
+   "copyright": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
+   "repo": "https://github.com/adobe-fonts/source-sans",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/sourcesans3/METADATA.pb"
   },
-  "Titillium Web": {
+  "Space Grotesk": {
    "license": "OFL",
-   "copyright": "Copyright (c) 2009-2011 by Accademia di Belle Arti di Urbino and students of MA course of Visual design. Some rights reserved.",
-   "repo": "https://github.com/googlefonts/titilliumweb",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/titilliumweb/METADATA.pb"
+   "copyright": "Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)",
+   "repo": "https://github.com/floriankarsten/space-grotesk",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/spacegrotesk/METADATA.pb"
+  },
+  "Barlow Condensed": {
+   "license": "OFL",
+   "copyright": "Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)",
+   "repo": "https://github.com/jpt/barlow",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/barlowcondensed/METADATA.pb"
+  },
+  "Bricolage Grotesque": {
+   "license": "OFL",
+   "copyright": "Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)",
+   "repo": "https://github.com/ateliertriay/bricolage",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/bricolagegrotesque/METADATA.pb"
+  },
+  "Karla": {
+   "license": "OFL",
+   "copyright": "Copyright 2019 The Karla Project Authors (https://github.com/googlefonts/karla)",
+   "repo": "https://github.com/googlefonts/karla",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/karla/METADATA.pb"
   },
   "Fira Sans": {
    "license": "OFL",
@@ -340,23 +334,11 @@
    "repo": "https://github.com/googlefonts/FiraGFVersion",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/firasans/METADATA.pb"
   },
-  "Smooch Sans": {
+  "Titillium Web": {
    "license": "OFL",
-   "copyright": "Copyright 2016 The Smooch Sans Project Authors (https://github.com/googlefonts/smooch-sans)",
-   "repo": "https://github.com/googlefonts/smooch-sans",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/smoochsans/METADATA.pb"
-  },
-  "IBM Plex Mono": {
-   "license": "OFL",
-   "copyright": "Copyright 2017 IBM Corp. All rights reserved.",
-   "repo": "https://github.com/googlefonts/plex",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/ibmplexmono/METADATA.pb"
-  },
-  "Inter Tight": {
-   "license": "OFL",
-   "copyright": "Copyright 2022 The Inter Project Authors (https://github.com/rsms/inter-tight)",
-   "repo": "https://github.com/rsms/inter-gf-tight",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/intertight/METADATA.pb"
+   "copyright": "Copyright (c) 2009-2011 by Accademia di Belle Arti di Urbino and students of MA course of Visual design. Some rights reserved.",
+   "repo": "https://github.com/googlefonts/titilliumweb",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/titilliumweb/METADATA.pb"
   },
   "Libre Baskerville": {
    "license": "OFL",
@@ -364,29 +346,29 @@
    "repo": "https://github.com/impallari/Libre-Baskerville",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/librebaskerville/METADATA.pb"
   },
-  "Noto Serif": {
-   "license": "OFL",
-   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
-   "repo": "https://github.com/notofonts/latin-greek-cyrillic",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notoserif/METADATA.pb"
-  },
   "Fraunces": {
    "license": null,
    "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
    "repo": "https://github.com/undercasetype/Fraunces",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/fraunces/METADATA.pb"
   },
-  "EB Garamond": {
+  "Noto Serif": {
    "license": "OFL",
-   "copyright": "Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)",
-   "repo": "https://github.com/octaviopardo/EBGaramond12",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/ebgaramond/METADATA.pb"
+   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
+   "repo": "https://github.com/notofonts/latin-greek-cyrillic",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notoserif/METADATA.pb"
   },
-  "Noto Sans SC": {
+  "Inter Tight": {
    "license": "OFL",
-   "copyright": "(c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-   "repo": "https://github.com/notofonts/noto-cjk",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notosanssc/METADATA.pb"
+   "copyright": "Copyright 2022 The Inter Project Authors (https://github.com/rsms/inter-tight)",
+   "repo": "https://github.com/rsms/inter-gf-tight",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/intertight/METADATA.pb"
+  },
+  "IBM Plex Mono": {
+   "license": "OFL",
+   "copyright": "Copyright 2017 IBM Corp. All rights reserved.",
+   "repo": "https://github.com/googlefonts/plex",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/ibmplexmono/METADATA.pb"
   },
   "Heebo": {
    "license": "OFL",
@@ -394,11 +376,23 @@
    "repo": "https://github.com/OdedEzer/heebo",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/heebo/METADATA.pb"
   },
+  "EB Garamond": {
+   "license": "OFL",
+   "copyright": "Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)",
+   "repo": "https://github.com/octaviopardo/EBGaramond12",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/ebgaramond/METADATA.pb"
+  },
   "PT Serif": {
    "license": null,
    "copyright": "Copyright © 2010 ParaType Ltd (yakupov@paratype.com). All rights reserved.",
    "repo": "https://github.com/googlefonts/ptserif",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/ptserif/METADATA.pb"
+  },
+  "Noto Sans SC": {
+   "license": "OFL",
+   "copyright": "(c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+   "repo": "https://github.com/notofonts/noto-cjk",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notosanssc/METADATA.pb"
   },
   "Libre Franklin": {
    "license": null,
@@ -406,71 +400,11 @@
    "repo": "https://github.com/googlefonts/Libre-Franklin",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/librefranklin/METADATA.pb"
   },
-  "Geist": {
-   "license": null,
-   "copyright": "Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font)",
-   "repo": "https://github.com/vercel/geist-font",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/geist/METADATA.pb"
-  },
-  "Caveat": {
-   "license": null,
-   "copyright": "Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)",
-   "repo": "https://github.com/googlefonts/caveat",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/caveat/METADATA.pb"
-  },
-  "Josefin Sans": {
-   "license": null,
-   "copyright": "Copyright 2010 The Josefin Sans Project Authors (https://github.com/ThomasJockin/JosefinSansFont-master), with Reserved Font Name \\\"Josefin Sans\\\".",
-   "repo": "https://github.com/googlefonts/josefinsans",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/josefinsans/METADATA.pb"
-  },
-  "Google Sans Flex": {
-   "license": null,
-   "copyright": "Copyright 2025 The Google Sans Flex Project Authors (https://github.com/googlefonts/googlesans-flex)",
-   "repo": "https://github.com/googlefonts/googlesans-flex",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/googlesansflex/METADATA.pb"
-  },
-  "Public Sans": {
-   "license": "OFL",
-   "copyright": "Copyright 2015 The Public Sans Project Authors (https://github.com/uswds/public-sans)",
-   "repo": "https://github.com/uswds/public-sans",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/publicsans/METADATA.pb"
-  },
-  "Assistant": {
-   "license": null,
-   "copyright": "Copyright 2020 The Assistant Project Authors (https://github.com/hafontia/Assistant). Copyright 2010 The Source Sans Pro Authors (https://github.com/adobe-fonts/source-sans-pro), with Reserved Font Name \\'Source\\'. Source is a trademark of Adobe Systems Incorporated in the United States and/or other countries.",
-   "repo": "https://github.com/TypeNetwork/Assistant",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/assistant/METADATA.pb"
-  },
-  "Source Code Pro": {
-   "license": "OFL",
-   "copyright": "© 2010 - 2020 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
-   "repo": "https://github.com/adobe-fonts/source-code-pro",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/sourcecodepro/METADATA.pb"
-  },
-  "Noto Serif JP": {
-   "license": null,
-   "copyright": "(c) 2017-2024 Adobe (http://www.adobe.com/).",
-   "repo": "https://www.github.com/notofonts/noto-cjk",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notoserifjp/METADATA.pb"
-  },
   "Noto Color Emoji": {
    "license": "OFL",
    "copyright": "Copyright 2021 Google Inc. All Rights Reserved.",
    "repo": "https://github.com/googlefonts/noto-emoji",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notocoloremoji/METADATA.pb"
-  },
-  "Sora": {
-   "license": null,
-   "copyright": "Copyright 2019 The Sora Project Authors (https://github.com/sora-xor/sora-font)",
-   "repo": "https://github.com/sora-xor/sora-font",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/sora/METADATA.pb"
-  },
-  "Dancing Script": {
-   "license": "OFL",
-   "copyright": "Copyright 2016 The Dancing Script Project Authors (https://github.com/googlefonts/DancingScript), with Reserved Font Name \\'Dancing Script\\'.",
-   "repo": "https://github.com/googlefonts/DancingScript",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/dancingscript/METADATA.pb"
   },
   "Changa One": {
    "license": null,
@@ -478,11 +412,47 @@
    "repo": "https://github.com/etunni/changa-one",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/changaone/METADATA.pb"
   },
-  "Schibsted Grotesk": {
+  "Google Sans Flex": {
    "license": null,
-   "copyright": "Copyright 2023 The Schibsted-Grotesk Project Authors (https://github.com/schibsted/schibsted-grotesk)",
-   "repo": "https://github.com/schibsted/schibsted-grotesk",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/schibstedgrotesk/METADATA.pb"
+   "copyright": "Copyright 2025 The Google Sans Flex Project Authors (https://github.com/googlefonts/googlesans-flex)",
+   "repo": "https://github.com/googlefonts/googlesans-flex",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/googlesansflex/METADATA.pb"
+  },
+  "Assistant": {
+   "license": null,
+   "copyright": "Copyright 2020 The Assistant Project Authors (https://github.com/hafontia/Assistant). Copyright 2010 The Source Sans Pro Authors (https://github.com/adobe-fonts/source-sans-pro), with Reserved Font Name \\'Source\\'. Source is a trademark of Adobe Systems Incorporated in the United States and/or other countries.",
+   "repo": "https://github.com/TypeNetwork/Assistant",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/assistant/METADATA.pb"
+  },
+  "Josefin Sans": {
+   "license": null,
+   "copyright": "Copyright 2010 The Josefin Sans Project Authors (https://github.com/ThomasJockin/JosefinSansFont-master), with Reserved Font Name \\\"Josefin Sans\\\".",
+   "repo": "https://github.com/googlefonts/josefinsans",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/josefinsans/METADATA.pb"
+  },
+  "Noto Serif JP": {
+   "license": null,
+   "copyright": "(c) 2017-2024 Adobe (http://www.adobe.com/).",
+   "repo": "https://www.github.com/notofonts/noto-cjk",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notoserifjp/METADATA.pb"
+  },
+  "Public Sans": {
+   "license": "OFL",
+   "copyright": "Copyright 2015 The Public Sans Project Authors (https://github.com/uswds/public-sans)",
+   "repo": "https://github.com/uswds/public-sans",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/publicsans/METADATA.pb"
+  },
+  "Dancing Script": {
+   "license": "OFL",
+   "copyright": "Copyright 2016 The Dancing Script Project Authors (https://github.com/googlefonts/DancingScript), with Reserved Font Name \\'Dancing Script\\'.",
+   "repo": "https://github.com/googlefonts/DancingScript",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/dancingscript/METADATA.pb"
+  },
+  "Inconsolata": {
+   "license": "OFL",
+   "copyright": "Copyright 2006 The Inconsolata Project Authors (https://github.com/cyrealtype/Inconsolata)",
+   "repo": "https://github.com/googlefonts/Inconsolata",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/inconsolata/METADATA.pb"
   },
   "Cairo": {
    "license": null,
@@ -490,17 +460,29 @@
    "repo": "https://github.com/Gue3bara/Cairo",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/cairo/METADATA.pb"
   },
-  "Zeyada": {
+  "Geist": {
    "license": null,
-   "copyright": "Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com kimberlygeswein@gmail.com)",
-   "repo": "https://github.com/googlefonts/googlefontdirectory-hg",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/zeyada/METADATA.pb"
+   "copyright": "Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font)",
+   "repo": "https://github.com/vercel/geist-font",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/geist/METADATA.pb"
   },
-  "Instrument Sans": {
+  "Sora": {
    "license": null,
-   "copyright": "Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)",
-   "repo": "https://github.com/Instrument/instrument-sans",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/instrumentsans/METADATA.pb"
+   "copyright": "Copyright 2019 The Sora Project Authors (https://github.com/sora-xor/sora-font)",
+   "repo": "https://github.com/sora-xor/sora-font",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/sora/METADATA.pb"
+  },
+  "Schibsted Grotesk": {
+   "license": null,
+   "copyright": "Copyright 2023 The Schibsted-Grotesk Project Authors (https://github.com/schibsted/schibsted-grotesk)",
+   "repo": "https://github.com/schibsted/schibsted-grotesk",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/schibstedgrotesk/METADATA.pb"
+  },
+  "Source Code Pro": {
+   "license": "OFL",
+   "copyright": "© 2010 - 2020 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+   "repo": "https://github.com/adobe-fonts/source-code-pro",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/sourcecodepro/METADATA.pb"
   },
   "Fjalla One": {
    "license": null,
@@ -508,53 +490,17 @@
    "repo": "https://github.com/SorkinType/FjallaOne",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/fjallaone/METADATA.pb"
   },
+  "Caveat": {
+   "license": null,
+   "copyright": "Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)",
+   "repo": "https://github.com/googlefonts/caveat",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/caveat/METADATA.pb"
+  },
   "Hind Siliguri": {
    "license": null,
    "copyright": "Copyright (c) 2015 Indian Type Foundry (info@indiantypefoundry.com)",
    "repo": "https://github.com/itfoundry/hind-siliguri",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/hindsiliguri/METADATA.pb"
-  },
-  "Lexend": {
-   "license": null,
-   "copyright": "Copyright 2019 The Lexend Project Authors (https://github.com/googlefonts/lexend)",
-   "repo": "https://github.com/googlefonts/lexend",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/lexend/METADATA.pb"
-  },
-  "Cabin": {
-   "license": null,
-   "copyright": "Copyright 2018 The Cabin Project Authors (https://github.com/impallari/Cabin)",
-   "repo": "https://github.com/impallari/Cabin",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/cabin/METADATA.pb"
-  },
-  "Bitter": {
-   "license": null,
-   "copyright": "Copyright 2011 The Bitter Project Authors (https://github.com/solmatas/BitterPro)",
-   "repo": "https://github.com/solmatas/BitterPro",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/bitter/METADATA.pb"
-  },
-  "Newsreader": {
-   "license": null,
-   "copyright": "Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)",
-   "repo": "https://github.com/productiontype/NewsReader",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/newsreader/METADATA.pb"
-  },
-  "Urbanist": {
-   "license": null,
-   "copyright": "Copyright 2021 The Urbanist Project Authors (https://github.com/coreyhu/Urbanist)",
-   "repo": "https://github.com/coreyhu/Urbanist",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/urbanist/METADATA.pb"
-  },
-  "Source Serif 4": {
-   "license": null,
-   "copyright": "© 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
-   "repo": "https://github.com/adobe-fonts/source-serif",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/sourceserif4/METADATA.pb"
-  },
-  "Roboto Flex": {
-   "license": null,
-   "copyright": "Copyright 2017 The Roboto Flex Project Authors (https://github.com/googlefonts/roboto-flex)",
-   "repo": "https://github.com/googlefonts/Roboto-Flex",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/robotoflex/METADATA.pb"
   },
   "Lobster Two": {
    "license": null,
@@ -562,17 +508,41 @@
    "repo": "https://github.com/googlefonts/lobstertwo",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/lobstertwo/METADATA.pb"
   },
-  "Red Hat Display": {
+  "Newsreader": {
    "license": null,
-   "copyright": "Copyright 2024 The Red Hat Project Authors (https://github.com/RedHatOfficial/RedHatFont)",
-   "repo": "https://github.com/RedHatOfficial/RedHatFont",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/redhatdisplay/METADATA.pb"
+   "copyright": "Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)",
+   "repo": "https://github.com/productiontype/NewsReader",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/newsreader/METADATA.pb"
   },
-  "DM Serif Display": {
+  "Bitter": {
    "license": null,
-   "copyright": "Copyright 2014 - 2017 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name \\'Source\\'. Copyright 2019 Google LLC.",
-   "repo": "https://github.com/googlefonts/dm-fonts",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/dmserifdisplay/METADATA.pb"
+   "copyright": "Copyright 2011 The Bitter Project Authors (https://github.com/solmatas/BitterPro)",
+   "repo": "https://github.com/solmatas/BitterPro",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/bitter/METADATA.pb"
+  },
+  "Cabin": {
+   "license": null,
+   "copyright": "Copyright 2018 The Cabin Project Authors (https://github.com/impallari/Cabin)",
+   "repo": "https://github.com/impallari/Cabin",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/cabin/METADATA.pb"
+  },
+  "Alfa Slab One": {
+   "license": null,
+   "copyright": "Copyright 2016 The Alfa Slab One Project Authors (http://www.jmsole.cl | info@jmsole.cl), with Reserved Font Name \\\"Alfa Slab\\\".",
+   "repo": "https://github.com/googlefonts/alfaslabone",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/alfaslabone/METADATA.pb"
+  },
+  "Instrument Sans": {
+   "license": null,
+   "copyright": "Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)",
+   "repo": "https://github.com/Instrument/instrument-sans",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/instrumentsans/METADATA.pb"
+  },
+  "Urbanist": {
+   "license": null,
+   "copyright": "Copyright 2021 The Urbanist Project Authors (https://github.com/coreyhu/Urbanist)",
+   "repo": "https://github.com/coreyhu/Urbanist",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/urbanist/METADATA.pb"
   },
   "Dosis": {
    "license": null,
@@ -580,11 +550,23 @@
    "repo": "https://github.com/googlefonts/dosis-vf",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/dosis/METADATA.pb"
   },
-  "Geist Mono": {
+  "Red Hat Display": {
    "license": null,
-   "copyright": "Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)",
-   "repo": "https://github.com/vercel/geist-font",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/geistmono/METADATA.pb"
+   "copyright": "Copyright 2024 The Red Hat Project Authors (https://github.com/RedHatOfficial/RedHatFont)",
+   "repo": "https://github.com/RedHatOfficial/RedHatFont",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/redhatdisplay/METADATA.pb"
+  },
+  "Roboto Flex": {
+   "license": null,
+   "copyright": "Copyright 2017 The Roboto Flex Project Authors (https://github.com/googlefonts/roboto-flex)",
+   "repo": "https://github.com/googlefonts/Roboto-Flex",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/robotoflex/METADATA.pb"
+  },
+  "Lexend": {
+   "license": null,
+   "copyright": "Copyright 2019 The Lexend Project Authors (https://github.com/googlefonts/lexend)",
+   "repo": "https://github.com/googlefonts/lexend",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/lexend/METADATA.pb"
   },
   "Fredoka": {
    "license": null,
@@ -598,29 +580,17 @@
    "repo": "https://github.com/EkType/Mukta",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/mukta/METADATA.pb"
   },
-  "Rajdhani": {
+  "DM Serif Display": {
    "license": null,
-   "copyright": "Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)",
-   "repo": "https://github.com/itfoundry/rajdhani",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/rajdhani/METADATA.pb"
+   "copyright": "Copyright 2014 - 2017 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name \\'Source\\'. Copyright 2019 Google LLC.",
+   "repo": "https://github.com/googlefonts/dm-fonts",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/dmserifdisplay/METADATA.pb"
   },
-  "Nanum Gothic": {
-   "license": "OFL",
-   "copyright": "Copyright © 2010 NHN Corporation. All rights reserved. Font designed by Sandoll Communications Inc.",
-   "repo": "https://github.com/googlefonts/nanumgothic",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/nanumgothic/METADATA.pb"
-  },
-  "Bodoni Moda": {
+  "Source Serif 4": {
    "license": null,
-   "copyright": "Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni)",
-   "repo": "https://github.com/indestructible-type/Bodoni",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/bodonimoda/METADATA.pb"
-  },
-  "Alfa Slab One": {
-   "license": null,
-   "copyright": "Copyright 2016 The Alfa Slab One Project Authors (http://www.jmsole.cl | info@jmsole.cl), with Reserved Font Name \\\"Alfa Slab\\\".",
-   "repo": "https://github.com/googlefonts/alfaslabone",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/alfaslabone/METADATA.pb"
+   "copyright": "© 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+   "repo": "https://github.com/adobe-fonts/source-serif",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/sourceserif4/METADATA.pb"
   },
   "M PLUS Rounded 1c": {
    "license": null,
@@ -634,11 +604,11 @@
    "repo": "https://github.com/NDISCOVER/Cinzel",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/cinzel/METADATA.pb"
   },
-  "Onest": {
+  "Rajdhani": {
    "license": null,
-   "copyright": "Copyright 2021 The Onest Project Authors (https://github.com/simpals/onest)",
-   "repo": "https://github.com/simpals/onest",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/onest/METADATA.pb"
+   "copyright": "Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)",
+   "repo": "https://github.com/itfoundry/rajdhani",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/rajdhani/METADATA.pb"
   },
   "Noto Sans Khmer": {
    "license": null,
@@ -646,29 +616,11 @@
    "repo": "https://github.com/notofonts/khmer",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notosanskhmer/METADATA.pb"
   },
-  "Hanken Grotesk": {
+  "Bodoni Moda": {
    "license": null,
-   "copyright": "Copyright 2021 The Hanken Grotesk Project Authors (https://github.com/marcologous/hanken-grotesk)",
-   "repo": "https://github.com/marcologous/hanken-grotesk",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/hankengrotesk/METADATA.pb"
-  },
-  "Hind": {
-   "license": null,
-   "copyright": "Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)",
-   "repo": "https://github.com/itfoundry/hind",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/hind/METADATA.pb"
-  },
-  "Noto Sans Telugu": {
-   "license": null,
-   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/telugu)",
-   "repo": "https://github.com/notofonts/telugu",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notosanstelugu/METADATA.pb"
-  },
-  "Barlow Semi Condensed": {
-   "license": null,
-   "copyright": "Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)",
-   "repo": "https://github.com/jpt/barlow",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/barlowsemicondensed/METADATA.pb"
+   "copyright": "Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni)",
+   "repo": "https://github.com/indestructible-type/Bodoni",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/bodonimoda/METADATA.pb"
   },
   "Exo 2": {
    "license": null,
@@ -676,17 +628,71 @@
    "repo": "https://github.com/googlefonts/Exo-2.0",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/exo2/METADATA.pb"
   },
-  "Oxygen": {
-   "license": null,
-   "copyright": "Copyright (c) 2012, Vernon Adams (vern@newtypography.co.uk), with Reserved Font Names \\'Oxygen\\'",
-   "repo": "https://github.com/vernnobile/oxygenFont",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/oxygen/METADATA.pb"
+  "Nanum Gothic": {
+   "license": "OFL",
+   "copyright": "Copyright © 2010 NHN Corporation. All rights reserved. Font designed by Sandoll Communications Inc.",
+   "repo": "https://github.com/googlefonts/nanumgothic",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/nanumgothic/METADATA.pb"
   },
-  "Pacifico": {
+  "Onest": {
    "license": null,
-   "copyright": "Copyright 2018 The Pacifico Project Authors (https://github.com/googlefonts/Pacifico)",
-   "repo": "https://github.com/googlefonts/Pacifico",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/pacifico/METADATA.pb"
+   "copyright": "Copyright 2021 The Onest Project Authors (https://github.com/simpals/onest)",
+   "repo": "https://github.com/simpals/onest",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/onest/METADATA.pb"
+  },
+  "Geist Mono": {
+   "license": null,
+   "copyright": "Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)",
+   "repo": "https://github.com/vercel/geist-font",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/geistmono/METADATA.pb"
+  },
+  "M PLUS 1p": {
+   "license": null,
+   "copyright": "Copyright 2016 The M+ Project Authors.",
+   "repo": "https://github.com/coz-m/MPLUS_FONTS",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/mplus1p/METADATA.pb"
+  },
+  "Hind": {
+   "license": null,
+   "copyright": "Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)",
+   "repo": "https://github.com/itfoundry/hind",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/hind/METADATA.pb"
+  },
+  "Barlow Semi Condensed": {
+   "license": null,
+   "copyright": "Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)",
+   "repo": "https://github.com/jpt/barlow",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/barlowsemicondensed/METADATA.pb"
+  },
+  "Hanken Grotesk": {
+   "license": null,
+   "copyright": "Copyright 2021 The Hanken Grotesk Project Authors (https://github.com/marcologous/hanken-grotesk)",
+   "repo": "https://github.com/marcologous/hanken-grotesk",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/hankengrotesk/METADATA.pb"
+  },
+  "Noto Sans Telugu": {
+   "license": null,
+   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/telugu)",
+   "repo": "https://github.com/notofonts/telugu",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notosanstelugu/METADATA.pb"
+  },
+  "Tajawal": {
+   "license": null,
+   "copyright": "(c) 2017 by Boutros International. All rights reserved.",
+   "repo": "https://github.com/googlefonts/tajawal",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/tajawal/METADATA.pb"
+  },
+  "Zeyada": {
+   "license": null,
+   "copyright": "Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com kimberlygeswein@gmail.com)",
+   "repo": "https://github.com/googlefonts/googlefontdirectory-hg",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/zeyada/METADATA.pb"
+  },
+  "Orbitron": {
+   "license": null,
+   "copyright": "Copyright 2018 The Orbitron Project Authors (https://github.com/theleagueof/orbitron)",
+   "repo": "https://github.com/googlefonts/orbitron-vf",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/orbitron/METADATA.pb"
   },
   "Ramabhadra": {
    "license": null,
@@ -706,35 +712,11 @@
    "repo": "https://github.com/EkType/Anek",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/anektelugu/METADATA.pb"
   },
-  "Orbitron": {
+  "Pacifico": {
    "license": null,
-   "copyright": "Copyright 2018 The Orbitron Project Authors (https://github.com/theleagueof/orbitron)",
-   "repo": "https://github.com/googlefonts/orbitron-vf",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/orbitron/METADATA.pb"
-  },
-  "Overpass": {
-   "license": null,
-   "copyright": "Copyright 2021 The Overpass Project Authors (https://github.com/RedHatOfficial/Overpass)",
-   "repo": "https://github.com/RedHatOfficial/Overpass",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/overpass/METADATA.pb"
-  },
-  "Slabo 27px": {
-   "license": null,
-   "copyright": "Copyright (c) 2013, Tiro Typeworks Ltd (www.tiro.com).",
-   "repo": "https://github.com/TiroTypeworks/Slabo",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/slabo27px/METADATA.pb"
-  },
-  "Tajawal": {
-   "license": null,
-   "copyright": "(c) 2017 by Boutros International. All rights reserved.",
-   "repo": "https://github.com/googlefonts/tajawal",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/tajawal/METADATA.pb"
-  },
-  "DM Mono": {
-   "license": null,
-   "copyright": "Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)",
-   "repo": "https://github.com/googlefonts/dm-mono",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/dmmono/METADATA.pb"
+   "copyright": "Copyright 2018 The Pacifico Project Authors (https://github.com/googlefonts/Pacifico)",
+   "repo": "https://github.com/googlefonts/Pacifico",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/pacifico/METADATA.pb"
   },
   "Noto Sans Arabic": {
    "license": null,
@@ -742,107 +724,23 @@
    "repo": "https://github.com/notofonts/arabic",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notosansarabic/METADATA.pb"
   },
-  "Arvo": {
-   "license": null,
-   "copyright": "Copyright 2010 Anton Koovit.",
-   "repo": "https://github.com/antonxheight/Arvo",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/arvo/METADATA.pb"
-  },
-  "M PLUS 1p": {
-   "license": null,
-   "copyright": "Copyright 2016 The M+ Project Authors.",
-   "repo": "https://github.com/coz-m/MPLUS_FONTS",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/mplus1p/METADATA.pb"
-  },
-  "Chakra Petch": {
-   "license": null,
-   "copyright": "Copyright 2018 The Chakra Petch Project Authors (https://github.com/m4rc1e/Chakra-Petch.git)",
-   "repo": "https://github.com/m4rc1e/Chakra-Petch",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/chakrapetch/METADATA.pb"
-  },
   "Crimson Text": {
    "license": null,
    "copyright": "Copyright 2010 The Crimson Text Project Authors (https://github.com/googlefonts/Crimson)",
    "repo": "https://github.com/googlefonts/Crimson",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/crimsontext/METADATA.pb"
   },
-  "Lobster": {
+  "Oxygen": {
    "license": null,
-   "copyright": "Copyright 2010 The Lobster Project Authors (https://github.com/impallari/The-Lobster-Font), with Reserved Font Name \\\"Lobster\\\".",
-   "repo": "https://github.com/impallari/The-Lobster-Font",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/lobster/METADATA.pb"
+   "copyright": "Copyright (c) 2012, Vernon Adams (vern@newtypography.co.uk), with Reserved Font Names \\'Oxygen\\'",
+   "repo": "https://github.com/vernnobile/oxygenFont",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/oxygen/METADATA.pb"
   },
-  "Cormorant": {
+  "Slabo 27px": {
    "license": null,
-   "copyright": "Copyright 2015 The Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)",
-   "repo": "https://github.com/CatharsisFonts/Cormorant",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/cormorant/METADATA.pb"
-  },
-  "Noto Sans Thai": {
-   "license": null,
-   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/thai)",
-   "repo": "https://github.com/notofonts/thai",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notosansthai/METADATA.pb"
-  },
-  "Space Mono": {
-   "license": null,
-   "copyright": "Copyright 2016 The Space Mono Project Authors (https://github.com/googlefonts/spacemono)",
-   "repo": "https://github.com/googlefonts/spacemono",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/spacemono/METADATA.pb"
-  },
-  "Comfortaa": {
-   "license": null,
-   "copyright": "Copyright 2011 The Comfortaa Project Authors (https://github.com/alexeiva/comfortaa), with Reserved Font Name \\\"Comfortaa\\\".",
-   "repo": "https://github.com/alexeiva/comfortaa",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/comfortaa/METADATA.pb"
-  },
-  "Maven Pro": {
-   "license": null,
-   "copyright": "Copyright 2011 The Maven Pro Project Authors (https://github.com/m4rc1e/mavenproFont), with Reserved Font Name \\\"Maven Pro\\\".",
-   "repo": "https://www.github.com/m4rc1e/mavenproFont",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/mavenpro/METADATA.pb"
-  },
-  "Zen Kaku Gothic New": {
-   "license": null,
-   "copyright": "Copyright 2022 The Zen Project Authors (https://github.com/googlefonts/zen-kakugothic)",
-   "repo": "https://github.com/googlefonts/zen-kakugothic",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/zenkakugothicnew/METADATA.pb"
-  },
-  "PT Sans Narrow": {
-   "license": null,
-   "copyright": "Copyright © 2009 ParaType Ltd (yakupov@paratype.com). All rights reserved.",
-   "repo": "https://github.com/googlefonts/ptsansnarrow",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/ptsansnarrow/METADATA.pb"
-  },
-  "Baloo 2": {
-   "license": null,
-   "copyright": "Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)",
-   "repo": "https://github.com/yanone/Baloo2-Variable",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/baloo2/METADATA.pb"
-  },
-  "Teko": {
-   "license": null,
-   "copyright": "Copyright 2023 The Teko Project Authors (https://www.github.com/googlefonts/teko)",
-   "repo": "https://www.github.com/googlefonts/teko",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/teko/METADATA.pb"
-  },
-  "Albert Sans": {
-   "license": null,
-   "copyright": "Copyright 2021 The Albert Sans Project Authors (https://github.com/usted/Albert-Sans)",
-   "repo": "https://github.com/usted/Albert-Sans",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/albertsans/METADATA.pb"
-  },
-  "League Spartan": {
-   "license": null,
-   "copyright": "Copyright 2020 The League Spartan Project Authors (https://github.com/theleagueof/league-spartan)",
-   "repo": "https://github.com/theleagueof/league-spartan",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/leaguespartan/METADATA.pb"
-  },
-  "Bungee": {
-   "license": null,
-   "copyright": "Copyright 2023 The Bungee Project Authors (https://github.com/djrrb/Bungee)",
-   "repo": "https://github.com/djrrb/Bungee",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/bungee/METADATA.pb"
+   "copyright": "Copyright (c) 2013, Tiro Typeworks Ltd (www.tiro.com).",
+   "repo": "https://github.com/TiroTypeworks/Slabo",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/slabo27px/METADATA.pb"
   },
   "Epilogue": {
    "license": null,
@@ -850,11 +748,101 @@
    "repo": "https://github.com/Etcetera-Type-Co/Epilogue",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/epilogue/METADATA.pb"
   },
+  "Overpass": {
+   "license": null,
+   "copyright": "Copyright 2021 The Overpass Project Authors (https://github.com/RedHatOfficial/Overpass)",
+   "repo": "https://github.com/RedHatOfficial/Overpass",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/overpass/METADATA.pb"
+  },
+  "Arvo": {
+   "license": null,
+   "copyright": "Copyright 2010 Anton Koovit.",
+   "repo": "https://github.com/antonxheight/Arvo",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/arvo/METADATA.pb"
+  },
+  "Chakra Petch": {
+   "license": null,
+   "copyright": "Copyright 2018 The Chakra Petch Project Authors (https://github.com/m4rc1e/Chakra-Petch.git)",
+   "repo": "https://github.com/m4rc1e/Chakra-Petch",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/chakrapetch/METADATA.pb"
+  },
+  "DM Mono": {
+   "license": null,
+   "copyright": "Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)",
+   "repo": "https://github.com/googlefonts/dm-mono",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/dmmono/METADATA.pb"
+  },
+  "Teko": {
+   "license": null,
+   "copyright": "Copyright 2023 The Teko Project Authors (https://www.github.com/googlefonts/teko)",
+   "repo": "https://www.github.com/googlefonts/teko",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/teko/METADATA.pb"
+  },
+  "Lobster": {
+   "license": null,
+   "copyright": "Copyright 2010 The Lobster Project Authors (https://github.com/impallari/The-Lobster-Font), with Reserved Font Name \\\"Lobster\\\".",
+   "repo": "https://github.com/impallari/The-Lobster-Font",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/lobster/METADATA.pb"
+  },
+  "Zen Kaku Gothic New": {
+   "license": null,
+   "copyright": "Copyright 2022 The Zen Project Authors (https://github.com/googlefonts/zen-kakugothic)",
+   "repo": "https://github.com/googlefonts/zen-kakugothic",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/zenkakugothicnew/METADATA.pb"
+  },
+  "Noto Sans Thai": {
+   "license": null,
+   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/thai)",
+   "repo": "https://github.com/notofonts/thai",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notosansthai/METADATA.pb"
+  },
+  "Cormorant": {
+   "license": null,
+   "copyright": "Copyright 2015 The Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)",
+   "repo": "https://github.com/CatharsisFonts/Cormorant",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/cormorant/METADATA.pb"
+  },
+  "Baloo 2": {
+   "license": null,
+   "copyright": "Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)",
+   "repo": "https://github.com/yanone/Baloo2-Variable",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/baloo2/METADATA.pb"
+  },
+  "Space Mono": {
+   "license": null,
+   "copyright": "Copyright 2016 The Space Mono Project Authors (https://github.com/googlefonts/spacemono)",
+   "repo": "https://github.com/googlefonts/spacemono",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/spacemono/METADATA.pb"
+  },
+  "Bungee": {
+   "license": null,
+   "copyright": "Copyright 2023 The Bungee Project Authors (https://github.com/djrrb/Bungee)",
+   "repo": "https://github.com/djrrb/Bungee",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/bungee/METADATA.pb"
+  },
+  "PT Sans Narrow": {
+   "license": null,
+   "copyright": "Copyright © 2009 ParaType Ltd (yakupov@paratype.com). All rights reserved.",
+   "repo": "https://github.com/googlefonts/ptsansnarrow",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/ptsansnarrow/METADATA.pb"
+  },
+  "Comfortaa": {
+   "license": null,
+   "copyright": "Copyright 2011 The Comfortaa Project Authors (https://github.com/alexeiva/comfortaa), with Reserved Font Name \\\"Comfortaa\\\".",
+   "repo": "https://github.com/alexeiva/comfortaa",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/comfortaa/METADATA.pb"
+  },
   "Unbounded": {
    "license": null,
    "copyright": "Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)",
    "repo": "https://github.com/googlefonts/unbounded",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/unbounded/METADATA.pb"
+  },
+  "Maven Pro": {
+   "license": null,
+   "copyright": "Copyright 2011 The Maven Pro Project Authors (https://github.com/m4rc1e/mavenproFont), with Reserved Font Name \\\"Maven Pro\\\".",
+   "repo": "https://www.github.com/m4rc1e/mavenproFont",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/mavenpro/METADATA.pb"
   },
   "Be Vietnam Pro": {
    "license": null,
@@ -862,53 +850,11 @@
    "repo": "https://github.com/bettergui/BeVietnamPro",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/bevietnampro/METADATA.pb"
   },
-  "Zilla Slab": {
-   "license": null,
-   "copyright": "Copyright 2017, The Mozilla Foundation",
-   "repo": "https://github.com/mozilla/zilla-slab",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/zillaslab/METADATA.pb"
-  },
-  "Asap": {
-   "license": null,
-   "copyright": "Copyright 2018 The Asap Project Authors (https://github.com/Omnibus-Type/Asap)",
-   "repo": "https://github.com/Omnibus-Type/Asap",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/asap/METADATA.pb"
-  },
   "Abel": {
    "license": null,
    "copyright": "Copyright (c) 2011, Matthew Desmond (http://www.madtype.com | mattdesmond@gmail.com), with Reserved Font Name Abel.",
    "repo": "https://github.com/googlefonts/abel",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/abel/METADATA.pb"
-  },
-  "Roboto Serif": {
-   "license": null,
-   "copyright": "Copyright 2020 The Roboto Serif Project Authors (https://github.com/googlefonts/RobotoSerif)",
-   "repo": "https://github.com/googlefonts/roboto-serif",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/robotoserif/METADATA.pb"
-  },
-  "Questrial": {
-   "license": null,
-   "copyright": "Copyright 2011 The Questrial Project Authors (https://github.com/googlefonts/questrial)",
-   "repo": "https://github.com/googlefonts/questrial",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/questrial/METADATA.pb"
-  },
-  "Great Vibes": {
-   "license": null,
-   "copyright": "Copyright 2010 The Great Vibes Pro Project Authors (https://github.com/googlefonts/great-vibes)",
-   "repo": "https://github.com/googlefonts/great-vibes",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/greatvibes/METADATA.pb"
-  },
-  "Saira Condensed": {
-   "license": null,
-   "copyright": "Copyright 2016 The Saira Project Authors (omnibus.type@gmail.com), with reserved font name \\\"Saira\\\".",
-   "repo": "https://github.com/Omnibus-Type/Saira",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/sairacondensed/METADATA.pb"
-  },
-  "Archivo Narrow": {
-   "license": null,
-   "copyright": "Copyright 2019 The Archivo Narrow Project Authors (https://github.com/Omnibus-Type/ArchivoNarrow)",
-   "repo": "https://github.com/Omnibus-Type/ArchivoNarrow",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/archivonarrow/METADATA.pb"
   },
   "Marcellus": {
    "license": null,
@@ -916,95 +862,23 @@
    "repo": "https://github.com/googlefonts/marcellus",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/marcellus/METADATA.pb"
   },
-  "Spectral": {
+  "Albert Sans": {
    "license": null,
-   "copyright": "Copyright 2017 The Spectral Project Authors (https://github.com/productiontype/Spectral)",
-   "repo": "https://github.com/productiontype/Spectral",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/spectral/METADATA.pb"
+   "copyright": "Copyright 2021 The Albert Sans Project Authors (https://github.com/usted/Albert-Sans)",
+   "repo": "https://github.com/usted/Albert-Sans",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/albertsans/METADATA.pb"
   },
-  "Shadows Into Light": {
+  "Asap": {
    "license": null,
-   "copyright": "Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com kimberlygeswein@gmail.com)",
-   "repo": "https://github.com/googlefonts/googlefontdirectory-hg",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/shadowsintolight/METADATA.pb"
+   "copyright": "Copyright 2018 The Asap Project Authors (https://github.com/Omnibus-Type/Asap)",
+   "repo": "https://github.com/Omnibus-Type/Asap",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/asap/METADATA.pb"
   },
-  "Lilita One": {
+  "League Spartan": {
    "license": null,
-   "copyright": "Copyright (c) 2011 Juan Montoreano (juan@remolacha.biz), with Reserved Font Names \\\"Lilita One\\\"",
-   "repo": "https://github.com/googlefonts/lilitaone",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/lilitaone/METADATA.pb"
-  },
-  "Lexend Deca": {
-   "license": null,
-   "copyright": "Copyright 2019 The Lexend Project Authors (https://github.com/googlefonts/lexend)",
-   "repo": "https://github.com/googlefonts/lexend",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/lexenddeca/METADATA.pb"
-  },
-  "Abril Fatface": {
-   "license": null,
-   "copyright": "Copyright (c) 2011, Copyright (c) 2011, TypeTogether (www.type-together.com info@type-together.com), with Reserved Font Names \\\"Abril\\\" and \\\"Abril Fatface\\\"",
-   "repo": "https://github.com/googlefonts/abrilfatface",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/abrilfatface/METADATA.pb"
-  },
-  "Almarai": {
-   "license": null,
-   "copyright": "Copyright (c) 2019 by Almarai. All rights reserved.",
-   "repo": "https://github.com/JuergenWillrodt/Almarai",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/almarai/METADATA.pb"
-  },
-  "Domine": {
-   "license": null,
-   "copyright": "Copyright 2020 The Domine Project Authors (https://github.com/googlefonts/domine)",
-   "repo": "https://github.com/googlefonts/Domine",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/domine/METADATA.pb"
-  },
-  "Syne": {
-   "license": null,
-   "copyright": "Copyright 2019 The Syne Project Authors (https://gitlab.com/bonjour-monde/fonderie/syne-typeface)",
-   "repo": "https://gitlab.com/bonjour-monde/fonderie/syne-typeface",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/syne/METADATA.pb"
-  },
-  "Play": {
-   "license": null,
-   "copyright": "Copyright (c) 2011, Jonas Hecksher, Playtypes, e-types AS (lasse@e-types.com), with Reserved Font Name \\'Play\\', \\'Playtype\\', \\'Playtype Sans\\'.",
-   "repo": "https://github.com/googlefonts/googlefontdirectory-hg",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/play/METADATA.pb"
-  },
-  "Nanum Gothic Coding": {
-   "license": null,
-   "copyright": "Copyright © 2009 NHN Corporation. All rights reserved. Font designed by Sandoll Communications Inc.",
-   "repo": "https://github.com/naver/nanumfont",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/nanumgothiccoding/METADATA.pb"
-  },
-  "Exo": {
-   "license": null,
-   "copyright": "Copyright 2017 The Exo Project Authors (https://github.com/NDISCOVER/Exo-1.0)",
-   "repo": "https://github.com/NDISCOVER/Exo-1.0",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/exo/METADATA.pb"
-  },
-  "Varela Round": {
-   "license": null,
-   "copyright": "Copyright 2023 The Varela Round Project Authors (https://github.com/alefalefalef/Varela-Round-Hebrew/), with Reserved Font Names Varela and Varela Round.",
-   "repo": "https://github.com/m4rc1e/Varela-Round-Hebrew",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/varelaround/METADATA.pb"
-  },
-  "Geologica": {
-   "license": null,
-   "copyright": "Copyright 2020 The Geologica Project Authors (https://github.com/googlefonts/geologica)",
-   "repo": "https://github.com/googlefonts/geologica",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/geologica/METADATA.pb"
-  },
-  "ABeeZee": {
-   "license": null,
-   "copyright": "Copyright 2011 The ABeeZee Project Authors (https://github.com/googlefonts/abeezee) with Reserved Font Name ABeeZee",
-   "repo": "https://github.com/googlefonts/abeezee",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/abeezee/METADATA.pb"
-  },
-  "IBM Plex Sans Arabic": {
-   "license": null,
-   "copyright": "Copyright 2019 IBM Corp. All rights reserved.",
-   "repo": "https://github.com/googlefonts/plex",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/ibmplexsansarabic/METADATA.pb"
+   "copyright": "Copyright 2020 The League Spartan Project Authors (https://github.com/theleagueof/league-spartan)",
+   "repo": "https://github.com/theleagueof/league-spartan",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/leaguespartan/METADATA.pb"
   },
   "Faustina": {
    "license": null,
@@ -1012,11 +886,95 @@
    "repo": "https://github.com/Omnibus-Type/Faustina",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/faustina/METADATA.pb"
   },
-  "Noto Serif SC": {
+  "Questrial": {
    "license": null,
-   "copyright": "(c) 2017-2024 Adobe (http://www.adobe.com/).",
-   "repo": "https://www.github.com/notofonts/noto-cjk",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notoserifsc/METADATA.pb"
+   "copyright": "Copyright 2011 The Questrial Project Authors (https://github.com/googlefonts/questrial)",
+   "repo": "https://github.com/googlefonts/questrial",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/questrial/METADATA.pb"
+  },
+  "Roboto Serif": {
+   "license": null,
+   "copyright": "Copyright 2020 The Roboto Serif Project Authors (https://github.com/googlefonts/RobotoSerif)",
+   "repo": "https://github.com/googlefonts/roboto-serif",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/robotoserif/METADATA.pb"
+  },
+  "Archivo Narrow": {
+   "license": null,
+   "copyright": "Copyright 2019 The Archivo Narrow Project Authors (https://github.com/Omnibus-Type/ArchivoNarrow)",
+   "repo": "https://github.com/Omnibus-Type/ArchivoNarrow",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/archivonarrow/METADATA.pb"
+  },
+  "Lilita One": {
+   "license": null,
+   "copyright": "Copyright (c) 2011 Juan Montoreano (juan@remolacha.biz), with Reserved Font Names \\\"Lilita One\\\"",
+   "repo": "https://github.com/googlefonts/lilitaone",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/lilitaone/METADATA.pb"
+  },
+  "Almarai": {
+   "license": null,
+   "copyright": "Copyright (c) 2019 by Almarai. All rights reserved.",
+   "repo": "https://github.com/JuergenWillrodt/Almarai",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/almarai/METADATA.pb"
+  },
+  "Zilla Slab": {
+   "license": null,
+   "copyright": "Copyright 2017, The Mozilla Foundation",
+   "repo": "https://github.com/mozilla/zilla-slab",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/zillaslab/METADATA.pb"
+  },
+  "Saira Condensed": {
+   "license": null,
+   "copyright": "Copyright 2016 The Saira Project Authors (omnibus.type@gmail.com), with reserved font name \\\"Saira\\\".",
+   "repo": "https://github.com/Omnibus-Type/Saira",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/sairacondensed/METADATA.pb"
+  },
+  "Great Vibes": {
+   "license": null,
+   "copyright": "Copyright 2010 The Great Vibes Pro Project Authors (https://github.com/googlefonts/great-vibes)",
+   "repo": "https://github.com/googlefonts/great-vibes",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/greatvibes/METADATA.pb"
+  },
+  "IBM Plex Sans Arabic": {
+   "license": null,
+   "copyright": "Copyright 2019 IBM Corp. All rights reserved.",
+   "repo": "https://github.com/googlefonts/plex",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/ibmplexsansarabic/METADATA.pb"
+  },
+  "Shadows Into Light": {
+   "license": null,
+   "copyright": "Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com kimberlygeswein@gmail.com)",
+   "repo": "https://github.com/googlefonts/googlefontdirectory-hg",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/shadowsintolight/METADATA.pb"
+  },
+  "Domine": {
+   "license": null,
+   "copyright": "Copyright 2020 The Domine Project Authors (https://github.com/googlefonts/domine)",
+   "repo": "https://github.com/googlefonts/Domine",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/domine/METADATA.pb"
+  },
+  "Spectral": {
+   "license": null,
+   "copyright": "Copyright 2017 The Spectral Project Authors (https://github.com/productiontype/Spectral)",
+   "repo": "https://github.com/productiontype/Spectral",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/spectral/METADATA.pb"
+  },
+  "Play": {
+   "license": null,
+   "copyright": "Copyright (c) 2011, Jonas Hecksher, Playtypes, e-types AS (lasse@e-types.com), with Reserved Font Name \\'Play\\', \\'Playtype\\', \\'Playtype Sans\\'.",
+   "repo": "https://github.com/googlefonts/googlefontdirectory-hg",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/play/METADATA.pb"
+  },
+  "Abril Fatface": {
+   "license": null,
+   "copyright": "Copyright (c) 2011, Copyright (c) 2011, TypeTogether (www.type-together.com info@type-together.com), with Reserved Font Names \\\"Abril\\\" and \\\"Abril Fatface\\\"",
+   "repo": "https://github.com/googlefonts/abrilfatface",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/abrilfatface/METADATA.pb"
+  },
+  "ABeeZee": {
+   "license": null,
+   "copyright": "Copyright 2011 The ABeeZee Project Authors (https://github.com/googlefonts/abeezee) with Reserved Font Name ABeeZee",
+   "repo": "https://github.com/googlefonts/abeezee",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/abeezee/METADATA.pb"
   },
   "Frank Ruhl Libre": {
    "license": null,
@@ -1024,23 +982,59 @@
    "repo": "https://github.com/fontef/frankruhllibre",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/frankruhllibre/METADATA.pb"
   },
-  "Patrick Hand": {
+  "Lexend Deca": {
    "license": null,
-   "copyright": "Copyright (c) 2010-2012 Patrick Wagesreiter (mail@patrickwagesreiter.at)",
-   "repo": "https://github.com/googlefonts/patrickhand",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/patrickhand/METADATA.pb"
+   "copyright": "Copyright 2019 The Lexend Project Authors (https://github.com/googlefonts/lexend)",
+   "repo": "https://github.com/googlefonts/lexend",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/lexenddeca/METADATA.pb"
   },
-  "Crete Round": {
+  "Exo": {
    "license": null,
-   "copyright": "Copyright (c) 2011, TypeTogether (www.type-together.com info@type-together.com), with Reserved Font Names \\\"Crete\\\" and \\\"Crete Round\\\"",
-   "repo": "https://github.com/googlefonts/creteround",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/creteround/METADATA.pb"
+   "copyright": "Copyright 2017 The Exo Project Authors (https://github.com/NDISCOVER/Exo-1.0)",
+   "repo": "https://github.com/NDISCOVER/Exo-1.0",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/exo/METADATA.pb"
   },
-  "Playfair": {
+  "Geologica": {
    "license": null,
-   "copyright": "Copyright 2005 The Playfair Project Authors (https://github.com/clauseggers/Playfair)",
-   "repo": "https://github.com/googlefonts/Playfair",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/playfair/METADATA.pb"
+   "copyright": "Copyright 2020 The Geologica Project Authors (https://github.com/googlefonts/geologica)",
+   "repo": "https://github.com/googlefonts/geologica",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/geologica/METADATA.pb"
+  },
+  "Noto Serif SC": {
+   "license": null,
+   "copyright": "(c) 2017-2024 Adobe (http://www.adobe.com/).",
+   "repo": "https://www.github.com/notofonts/noto-cjk",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notoserifsc/METADATA.pb"
+  },
+  "Nanum Gothic Coding": {
+   "license": null,
+   "copyright": "Copyright © 2009 NHN Corporation. All rights reserved. Font designed by Sandoll Communications Inc.",
+   "repo": "https://github.com/naver/nanumfont",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/nanumgothiccoding/METADATA.pb"
+  },
+  "Sofia Sans": {
+   "license": null,
+   "copyright": "Copyright 2019 The Sofia Sans Project Authors (https://github.com/lettersoup/Sofia-Sans)",
+   "repo": "https://github.com/lettersoup/Sofia-Sans",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/sofiasans/METADATA.pb"
+  },
+  "Zen Maru Gothic": {
+   "license": null,
+   "copyright": "Copyright 2021 The Zen Maru Gothic Authors (https://github.com/googlefonts/zen-marugothic)",
+   "repo": "https://github.com/googlefonts/zen-marugothic",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/zenmarugothic/METADATA.pb"
+  },
+  "Syne": {
+   "license": null,
+   "copyright": "Copyright 2019 The Syne Project Authors (https://gitlab.com/bonjour-monde/fonderie/syne-typeface)",
+   "repo": "https://gitlab.com/bonjour-monde/fonderie/syne-typeface",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/syne/METADATA.pb"
+  },
+  "M PLUS 1": {
+   "license": null,
+   "copyright": "Copyright 2021 The M+ FONTS Project Authors (https://github.com/coz-m/MPLUS_FONTS)",
+   "repo": "https://github.com/coz-m/MPLUS_FONTS",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/mplus1/METADATA.pb"
   },
   "Quantico": {
    "license": null,
@@ -1048,11 +1042,17 @@
    "repo": "https://github.com/googlefonts/quantico",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/quantico/METADATA.pb"
   },
-  "Montserrat Alternates": {
+  "Noto Serif TC": {
    "license": null,
-   "copyright": "Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)",
-   "repo": "https://github.com/JulietaUla/Montserrat",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/montserratalternates/METADATA.pb"
+   "copyright": "(c) 2017-2024 Adobe (http://www.adobe.com/).",
+   "repo": "https://www.github.com/notofonts/noto-cjk",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notoseriftc/METADATA.pb"
+  },
+  "Varela Round": {
+   "license": null,
+   "copyright": "Copyright 2023 The Varela Round Project Authors (https://github.com/alefalefalef/Varela-Round-Hebrew/), with Reserved Font Names Varela and Varela Round.",
+   "repo": "https://github.com/m4rc1e/Varela-Round-Hebrew",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/varelaround/METADATA.pb"
   },
   "IBM Plex Serif": {
    "license": null,
@@ -1066,59 +1066,17 @@
    "repo": "https://github.com/googlefonts/permanentmarker",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/apache/permanentmarker/METADATA.pb"
   },
-  "Noto Serif KR": {
-   "license": null,
-   "copyright": "(c) 2017-2024 Adobe (http://www.adobe.com/).",
-   "repo": "https://www.github.com/notofonts/noto-cjk",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notoserifkr/METADATA.pb"
-  },
-  "Baskervville": {
-   "license": null,
-   "copyright": "Copyright 2018 The Baskervville Project Authors (https://github.com/anrt-type/ANRT-Baskervville)",
-   "repo": "https://github.com/anrt-type/ANRT-Baskervville",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/baskervville/METADATA.pb"
-  },
-  "Noto Serif TC": {
-   "license": null,
-   "copyright": "(c) 2017-2024 Adobe (http://www.adobe.com/).",
-   "repo": "https://www.github.com/notofonts/noto-cjk",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notoseriftc/METADATA.pb"
-  },
-  "Nanum Myeongjo": {
-   "license": null,
-   "copyright": "Copyright © 2010 NHN Corporation. All rights reserved. Font designed by FONTRIX.",
-   "repo": "https://github.com/googlefonts/googlefontdirectory-hg",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/nanummyeongjo/METADATA.pb"
-  },
   "Amiri": {
    "license": null,
    "copyright": "Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri).",
    "repo": "https://github.com/aliftype/amiri.git",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/amiri/METADATA.pb"
   },
-  "Zen Maru Gothic": {
+  "Noto Serif KR": {
    "license": null,
-   "copyright": "Copyright 2021 The Zen Maru Gothic Authors (https://github.com/googlefonts/zen-marugothic)",
-   "repo": "https://github.com/googlefonts/zen-marugothic",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/zenmarugothic/METADATA.pb"
-  },
-  "Satisfy": {
-   "license": null,
-   "copyright": "Copyright (c) 2011 by Font Diner, Inc. All rights reserved.",
-   "repo": "https://github.com/googlefonts/satisfy",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/apache/satisfy/METADATA.pb"
-  },
-  "Alegreya Sans": {
-   "license": null,
-   "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)",
-   "repo": "https://github.com/huertatipografica/Alegreya-Sans",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/alegreyasans/METADATA.pb"
-  },
-  "Noto Sans Devanagari": {
-   "license": null,
-   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/devanagari)",
-   "repo": "https://github.com/notofonts/devanagari",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notosansdevanagari/METADATA.pb"
+   "copyright": "(c) 2017-2024 Adobe (http://www.adobe.com/).",
+   "repo": "https://www.github.com/notofonts/noto-cjk",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notoserifkr/METADATA.pb"
   },
   "Vollkorn": {
    "license": null,
@@ -1126,35 +1084,17 @@
    "repo": "https://github.com/FAlthausen/Vollkorn-Typeface",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/vollkorn/METADATA.pb"
   },
-  "Sarabun": {
+  "Patrick Hand": {
    "license": null,
-   "copyright": "Copyright 2018 The Sarabun Project Authors (https://github.com/cadsondemak/Sarabun)",
-   "repo": "https://github.com/cadsondemak/Sarabun",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/sarabun/METADATA.pb"
+   "copyright": "Copyright (c) 2010-2012 Patrick Wagesreiter (mail@patrickwagesreiter.at)",
+   "repo": "https://github.com/googlefonts/patrickhand",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/patrickhand/METADATA.pb"
   },
-  "Indie Flower": {
+  "Crete Round": {
    "license": null,
-   "copyright": "Copyright 2010 The Indie Flower Authors (kimberlygeswein.com)",
-   "repo": "https://github.com/googlefonts/indieflower",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/indieflower/METADATA.pb"
-  },
-  "Kalam": {
-   "license": null,
-   "copyright": "Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)",
-   "repo": "https://github.com/itfoundry/kalam",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/kalam/METADATA.pb"
-  },
-  "News Cycle": {
-   "license": null,
-   "copyright": "Copyright (c) 2010-2011, Nathan Willis (nwillis@glyphography.com), with Reserved Font Name \\\"News Cycle.\\\"",
-   "repo": "https://github.com/googlefonts/googlefontdirectory-hg",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/newscycle/METADATA.pb"
-  },
-  "Atkinson Hyperlegible": {
-   "license": null,
-   "copyright": "Copyright 2020 Braille Institute of America, Inc.",
-   "repo": "https://github.com/googlefonts/atkinson-hyperlegible",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/atkinsonhyperlegible/METADATA.pb"
+   "copyright": "Copyright (c) 2011, TypeTogether (www.type-together.com info@type-together.com), with Reserved Font Names \\\"Crete\\\" and \\\"Crete Round\\\"",
+   "repo": "https://github.com/googlefonts/creteround",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/creteround/METADATA.pb"
   },
   "Noto Sans Tamil": {
    "license": null,
@@ -1162,11 +1102,41 @@
    "repo": "https://github.com/notofonts/tamil",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notosanstamil/METADATA.pb"
   },
-  "Sofia Sans": {
+  "Baskervville": {
    "license": null,
-   "copyright": "Copyright 2019 The Sofia Sans Project Authors (https://github.com/lettersoup/Sofia-Sans)",
-   "repo": "https://github.com/lettersoup/Sofia-Sans",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/sofiasans/METADATA.pb"
+   "copyright": "Copyright 2018 The Baskervville Project Authors (https://github.com/anrt-type/ANRT-Baskervville)",
+   "repo": "https://github.com/anrt-type/ANRT-Baskervville",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/baskervville/METADATA.pb"
+  },
+  "Nanum Myeongjo": {
+   "license": null,
+   "copyright": "Copyright © 2010 NHN Corporation. All rights reserved. Font designed by FONTRIX.",
+   "repo": "https://github.com/googlefonts/googlefontdirectory-hg",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/nanummyeongjo/METADATA.pb"
+  },
+  "Kalam": {
+   "license": null,
+   "copyright": "Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)",
+   "repo": "https://github.com/itfoundry/kalam",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/kalam/METADATA.pb"
+  },
+  "Playfair": {
+   "license": null,
+   "copyright": "Copyright 2005 The Playfair Project Authors (https://github.com/clauseggers/Playfair)",
+   "repo": "https://github.com/googlefonts/Playfair",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/playfair/METADATA.pb"
+  },
+  "Noto Sans Devanagari": {
+   "license": null,
+   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/devanagari)",
+   "repo": "https://github.com/notofonts/devanagari",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notosansdevanagari/METADATA.pb"
+  },
+  "Atkinson Hyperlegible": {
+   "license": null,
+   "copyright": "Copyright 2020 Braille Institute of America, Inc.",
+   "repo": "https://github.com/googlefonts/atkinson-hyperlegible",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/atkinsonhyperlegible/METADATA.pb"
   },
   "Gravitas One": {
    "license": null,
@@ -1174,23 +1144,53 @@
    "repo": "https://github.com/googlefonts/gravitasone",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/gravitasone/METADATA.pb"
   },
+  "Noto Naskh Arabic": {
+   "license": null,
+   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)",
+   "repo": "https://github.com/notofonts/arabic",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/notonaskharabic/METADATA.pb"
+  },
+  "Hind Madurai": {
+   "license": null,
+   "copyright": "Copyright (c) 2015 Indian Type Foundry (info@indiantypefoundry.com)",
+   "repo": "https://github.com/itfoundry/hind-madurai",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/hindmadurai/METADATA.pb"
+  },
+  "Satisfy": {
+   "license": null,
+   "copyright": "Copyright (c) 2011 by Font Diner, Inc. All rights reserved.",
+   "repo": "https://github.com/googlefonts/satisfy",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/apache/satisfy/METADATA.pb"
+  },
+  "Sarabun": {
+   "license": null,
+   "copyright": "Copyright 2018 The Sarabun Project Authors (https://github.com/cadsondemak/Sarabun)",
+   "repo": "https://github.com/cadsondemak/Sarabun",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/sarabun/METADATA.pb"
+  },
+  "Shippori Mincho": {
+   "license": null,
+   "copyright": "Copyright 2021 The Shippori Mincho Project Authors (https://github.com/fontdasu/ShipporiMincho)",
+   "repo": "https://github.com/fontdasu/ShipporiMincho",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/shipporimincho/METADATA.pb"
+  },
   "Red Hat Text": {
    "license": null,
    "copyright": "Copyright 2024 The Red Hat Project Authors (https://github.com/RedHatOfficial/RedHatFont)",
    "repo": "https://github.com/RedHatOfficial/RedHatFont",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/redhattext/METADATA.pb"
   },
-  "Crimson Pro": {
+  "News Cycle": {
    "license": null,
-   "copyright": "Copyright 2018 The Crimson Pro Project Authors (https://github.com/Fonthausen/CrimsonPro)",
-   "repo": "https://github.com/Fonthausen/CrimsonPro",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/crimsonpro/METADATA.pb"
+   "copyright": "Copyright (c) 2010-2011, Nathan Willis (nwillis@glyphography.com), with Reserved Font Name \\\"News Cycle.\\\"",
+   "repo": "https://github.com/googlefonts/googlefontdirectory-hg",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/newscycle/METADATA.pb"
   },
-  "Courier Prime": {
+  "Hammersmith One": {
    "license": null,
-   "copyright": "Copyright 2015 The Courier Prime Project Authors (https://github.com/quoteunquoteapps/CourierPrime).",
-   "repo": "https://github.com/quoteunquoteapps/CourierPrime",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/courierprime/METADATA.pb"
+   "copyright": "Copyright (c) 2011, Sorkin Type Co. (www.sorkintype.com eben@eyebytes.com) with Reserved Font Name \\\"Hammersmith One\\\". This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+   "repo": "https://github.com/googlefonts/hammersmithone",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/hammersmithone/METADATA.pb"
   },
   "Literata": {
    "license": null,
@@ -1198,11 +1198,11 @@
    "repo": "https://github.com/googlefonts/literata",
    "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/literata/METADATA.pb"
   },
-  "Hammersmith One": {
+  "Indie Flower": {
    "license": null,
-   "copyright": "Copyright (c) 2011, Sorkin Type Co. (www.sorkintype.com eben@eyebytes.com) with Reserved Font Name \\\"Hammersmith One\\\". This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
-   "repo": "https://github.com/googlefonts/hammersmithone",
-   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/hammersmithone/METADATA.pb"
+   "copyright": "Copyright 2010 The Indie Flower Authors (kimberlygeswein.com)",
+   "repo": "https://github.com/googlefonts/indieflower",
+   "metadataUrl": "https://github.com/google/fonts/blob/5026800714d07231937d92eb4cceabf06e05d74e/ofl/indieflower/METADATA.pb"
   }
  }
 }
