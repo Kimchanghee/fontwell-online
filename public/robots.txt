@@ -1,3 +1,32 @@
+# 6대 검색엔진 + AI 크롤러 명시 허용 (fire-your-seo-agency 표준)
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
 User-agent: *
 Allow: /
 Disallow: /api/
