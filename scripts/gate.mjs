@@ -41,6 +41,11 @@ if (!/Sitemap:\s*https:\/\/fontwell\.online\/sitemap-index\.xml/.test(robots)) f
 if (/Disallow:\s*\/\s*$/m.test(robots)) fail('robots.txt', 'blocks the whole site');
 const ads = existsSync(join(dist, 'ads.txt')) ? readFileSync(join(dist, 'ads.txt'), 'utf8') : '';
 if (!ads.includes('google.com, pub-4490818204529253, DIRECT, f08c47fec0942fa0')) fail('ads.txt', 'wrong content');
+// 2026-12-13: AdSense was removed from the site; no built page may carry the account meta, loader or an ad unit.
+for (const f of walk(dist)) {
+  const h = readFileSync(f, 'utf8');
+  if (/google-adsense-account|pagead2\.googlesyndication\.com|class="adsbygoogle"|class="ad-slot"/.test(h)) fail(relative(dist, f), 'AdSense meta, loader or ad unit present');
+}
 
 const sitemapUrls = new Set();
 for (const n of readdirSync(dist).filter((n) => /^sitemap-.*\.xml$/.test(n) && n !== 'sitemap-index.xml')) {

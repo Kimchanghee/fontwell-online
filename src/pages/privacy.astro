@@ -5,11 +5,11 @@ import { site } from '../site.config';
 import { RELEASE } from '../lib/pages';
 import { fmtDate } from '../lib/data';
 
-const title = fitTitle(['Privacy policy: analytics, ads, cookies and fonts | Fontwell', 'Fontwell privacy policy: analytics, ads and cookies']);
+const title = fitTitle(['Privacy policy: analytics, cookies and fonts | Fontwell', 'Fontwell privacy policy: analytics, cookies and fonts']);
 const description = fitDesc([
-  'What Fontwell collects and why: Google Analytics 4, AdSense and third-party cookies, consent for EEA and UK visitors, Google Fonts requests, and opting out.',
-  'What Fontwell collects and why: Google Analytics 4, Google AdSense and third-party cookies, consent for EEA and UK visitors, Google Fonts specimen requests, and how to opt out.',
-  'What Fontwell collects and why: Google Analytics 4, AdSense and third-party cookies, consent for EEA and UK visitors, Google Fonts specimen requests and how to opt out.',
+  'What Fontwell collects and why: Google Analytics 4 and cookies, consent for EEA and UK visitors, Google Fonts requests, and how to opt out of analytics.',
+  'What Fontwell collects and why: Google Analytics 4 and cookies, consent for EEA and UK visitors, Google Fonts specimen requests, and how to opt out of analytics.',
+  'What Fontwell collects and why: Google Analytics 4 and cookies, consent in the EEA and the UK, Google Fonts specimen requests and how to opt out.',
 ]);
 const crumbs = [{ name: 'Desk', path: '/' }, { name: 'Privacy', path: '/privacy/' }];
 const ld = [{ '@type': 'WebPage', name: 'Privacy policy', url: abs('/privacy/'), dateModified: RELEASE }];
@@ -18,7 +18,7 @@ const ld = [{ '@type': 'WebPage', name: 'Privacy policy', url: abs('/privacy/'),
   <article class="prose">
     <div class="kicker">Privacy policy · effective {fmtDate(RELEASE)}</div>
     <h1>What data does Fontwell collect?</h1>
-    <p class="lede" data-answer>Fontwell has no accounts and no forms that store personal data. Pages may use Google Analytics 4 to measure visits and Google AdSense to show ads, both of which can use cookies, and specimen previews load font files from Google Fonts. Here is what each does and how to opt out.</p>
+    <p class="lede" data-answer>Fontwell has no accounts and no forms that store personal data. Pages may use Google Analytics 4 to measure visits, which can set cookies, and specimen previews load font files from Google Fonts. The site carries no advertising, so no ad cookies are set. Here is what each service does and how to opt out.</p>
 
     <h2>Who is responsible</h2>
     <p>Fontwell ({site.domain}) is responsible for this website. Contact: <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.</p>
@@ -29,16 +29,11 @@ const ld = [{ '@type': 'WebPage', name: 'Privacy policy', url: abs('/privacy/'),
     <h2>Google Analytics 4</h2>
     <p>When enabled, we use Google Analytics 4 to understand which pages and tools are used (for example page views and the events “tool_used” and “outbound_affiliate_click”, which records only the destination website’s host name). Analytics may set first-party cookies such as <code>_ga</code>. We do not send names, email addresses or the text you type into tools to Google Analytics. You can opt out with Google’s <a href="https://tools.google.com/dlpage/gaoptout">browser add-on</a> or by blocking cookies.</p>
 
-    <h2>Advertising: Google AdSense and third-party cookies</h2>
-    <p>Advertising is disabled by default. When explicitly enabled, Fontwell may show ads served by Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on a user’s prior visits to this website or other websites. Google’s use of advertising cookies enables it and its partners to serve ads based on your visits to this and/or other sites on the Internet.</p>
-    <ul>
-      <li>Opt out of personalised advertising in Google’s <a href="https://adssettings.google.com/">Ads Settings</a>.</li>
-      <li>Opt out of some third-party vendors’ cookies for personalised advertising at <a href="https://www.aboutads.info/choices/">aboutads.info</a> (US) or <a href="https://www.youronlinechoices.eu/">youronlinechoices.eu</a> (EU).</li>
-      <li>How Google uses data from sites that use its services: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</li>
-    </ul>
+    <h2>Advertising</h2>
+    <p>Fontwell carries no advertising at present. No AdSense or other ad script is loaded on any page, so no advertising cookies are set and there is no advertising identifier to opt out of. If advertising is introduced later, this policy will be updated first to name the purpose, the provider, the cookies used and how to opt out, and ads will only be served where any consent the law requires has been obtained.</p>
 
     <h2>Consent in the EEA, UK and Switzerland</h2>
-    <p>For visitors in the European Economic Area, the United Kingdom and Switzerland, Google consent mode is configured so that advertising and analytics storage are denied by default. No consent management platform or consent-choice interface has been verified for this build. Consent Mode defaults are not a consent banner. Advertising must remain disabled until the required certified CMP is configured and tested; analytics must also remain unconfigured until applicable consent requirements are met. Outside these regions consent defaults to granted, and you can opt out with the links above.</p>
+    <p>For visitors in the European Economic Area, the United Kingdom and Switzerland, Google consent mode is configured so that analytics storage is denied by default. No consent management platform or consent-choice interface has been verified for this build. Consent Mode defaults are not a consent banner. Analytics must remain unconfigured until applicable consent requirements are met, and any future advertising would need a certified CMP configured and tested first. Outside these regions analytics consent defaults to granted, and you can opt out with the link above.</p>
 
     <h2>Google Fonts specimens</h2>
     <p>Fontwell’s own text fonts are self-hosted. The live specimens on the <a href="/">proofing desk</a>, family pages and the <a href="/tools/pairing/">pairing tester</a> are loaded by your browser from the Google Fonts CSS API (<code>fonts.googleapis.com</code> and <code>fonts.gstatic.com</code>). Those requests send Google your IP address, browser user agent, the referring page and the characters being previewed. Google states that the Fonts API does not set or log cookies and that it does not use this information to create profiles or target ads. You can switch specimens off with the “Load live specimens from Google Fonts” checkbox on the desk or the button on a family page; the choice is stored in your browser’s local storage, not on our servers. Background: <a href="/guides/self-hosting-google-fonts-gdpr/">self-hosting Google Fonts and GDPR</a>.</p>
