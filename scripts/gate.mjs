@@ -8,6 +8,8 @@ const root = join(fileURLToPath(new URL('.', import.meta.url)), '..');
 const dist = join(root, 'dist');
 const ORIGIN = 'https://fontwell.online';
 const KEY = (readFileSync(join(root, 'src', 'site.config.ts'), 'utf8').match(/indexNowKey:\s*'([0-9a-f]+)'/) || [])[1];
+// 광고 토글: src/data/monetization.json 의 adsenseClient (빈 문자열이면 광고 미운영).
+const ADSENSE = String(JSON.parse(readFileSync(join(root, 'src', 'data', 'monetization.json'), 'utf8')).adsenseClient || '');
 
 const errors = [];
 const fail = (page, msg) => errors.push(`${page}: ${msg}`);
@@ -40,11 +42,21 @@ const robots = existsSync(join(dist, 'robots.txt')) ? readFileSync(join(dist, 'r
 if (!/Sitemap:\s*https:\/\/fontwell\.online\/sitemap-index\.xml/.test(robots)) fail('robots.txt', 'no sitemap line');
 if (/Disallow:\s*\/\s*$/m.test(robots)) fail('robots.txt', 'blocks the whole site');
 const ads = existsSync(join(dist, 'ads.txt')) ? readFileSync(join(dist, 'ads.txt'), 'utf8') : '';
-if (!ads.includes('google.com, pub-4490818204529253, DIRECT, f08c47fec0942fa0')) fail('ads.txt', 'wrong content');
+// ads.txt 는 설정(monetization.json 의 adsenseClient)에서 생성된다. 광고가 꺼져 있으면 비어 있어야 한다.
+{
+  const want = (/^(?:ca-)?(pub-\d{10,20})$/.exec(ADSENSE) ?? [])[1];
+  if (want ? !ads.includes(`google.com, ${want}, DIRECT, f08c47fec0942fa0`) : ads.trim() !== '') fail('ads.txt', 'does not match adsenseClient');
+}
 // 2026-12-13: AdSense was removed from the site; no built page may carry the account meta, loader or an ad unit.
 for (const f of walk(dist)) {
   const h = readFileSync(f, 'utf8');
-  if (/google-adsense-account|pagead2\.googlesyndication\.com|class="adsbygoogle"|class="ad-slot"/.test(h)) fail(relative(dist, f), 'AdSense meta, loader or ad unit present');
+  // 2026-12-13: 광고는 설정 기반 토글. adsenseClient 가 비면 흔적이 없어야 하고, 값이 있으면 메타·로더가 있어야 한다.
+  if (!ADSENSE) {
+    if (/google-adsense-account|pagead2\.googlesyndication\.com|class="adsbygoogle"|class="ad-slot"/.test(h)) fail(relative(dist, f), 'AdSense trace present but adsenseClient is empty');
+  } else {
+    if (!h.includes(`name="google-adsense-account" content="${ADSENSE}"`)) fail(relative(dist, f), 'adsenseClient set but account meta missing');
+    if (!h.includes(`pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE}`)) fail(relative(dist, f), 'adsenseClient set but pagead2 loader missing');
+  }
 }
 
 const sitemapUrls = new Set();

@@ -63,6 +63,11 @@ const commit = fontsData.licenseCommit?.slice(0, 7) ?? 'n/a';
   <meta name="twitter:image" content={abs(og)} />
   {site.gscVerification && <meta name="google-site-verification" content={site.gscVerification} />}
   {site.naverVerification && <meta name="naver-site-verification" content={site.naverVerification} />}
+  {/* 새 애드센스(withchcompany) 코드: monetization.json 의 adsenseClient 가 비어 있으면 한 줄도 출력되지 않는다. */}
+  {site.adsenseClient && <meta name="google-adsense-account" content={site.adsenseClient} />}
+  {site.adsenseClient && (
+    <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}`} crossorigin="anonymous"></script>
+  )}
   {site.bingVerification && <meta name="msvalidate.01" content={site.bingVerification} />}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
